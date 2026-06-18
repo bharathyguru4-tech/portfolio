@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Placement Management System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#0077cc;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+nav{
+    background:#005fa3;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+button{
+    background:#0077cc;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table, th, td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#0077cc;
+    color:white;
+}
+
+th, td{
+    padding:10px;
+    text-align:center;
+}
+
+footer{
+    background:#0077cc;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Online Placement Management System</h1>
+<p>Final Year Mini Project Prototype</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#register">Register</a>
+<a href="#jobs">Jobs</a>
+<a href="#companies">Companies</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="card" id="home">
+<h2>Welcome</h2>
+<p>
+This portal helps students register for placement drives,
+view company details, and apply for jobs.
+</p>
+</div>
+
+<div class="card" id="register">
+<h2>Student Registration</h2>
+
+<form>
+<input type="text" placeholder="Student Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="text" placeholder="Department" required>
+
+<input type="number" placeholder="CGPA" required>
+
+<select>
+<option>Select Year</option>
+<option>Final Year</option>
+<option>Third Year</option>
+</select>
+
+<button type="submit">Register</button>
+</form>
+</div>
+
+<div class="card" id="jobs">
+<h2>Available Jobs</h2>
+
+<table>
+<tr>
+<th>Company</th>
+<th>Role</th>
+<th>Package</th>
+<th>Apply</th>
+</tr>
+
+<tr>
+<td>TCS</td>
+<td>Software Engineer</td>
+<td>4.5 LPA</td>
+<td><button>Apply</button></td>
+</tr>
+
+<tr>
+<td>Infosys</td>
+<td>System Engineer</td>
+<td>5 LPA</td>
+<td><button>Apply</button></td>
+</tr>
+
+<tr>
+<td>Wipro</td>
+<td>Developer</td>
+<td>4 LPA</td>
+<td><button>Apply</button></td>
+</tr>
+
+</table>
+</div>
+
+<div class="card" id="companies">
+<h2>Recruiting Companies</h2>
+
+<ul>
+<li>TCS</li>
+<li>Infosys</li>
+<li>Wipro</li>
+<li>Accenture</li>
+<li>Cognizant</li>
+</ul>
+</div>
+
+<div class="card" id="contact">
+<h2>Contact Placement Cell</h2>
+
+<p>Email: placement@college.edu</p>
+<p>Phone: +91 9876543210</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Online Placement Management System</p>
+</footer>
+
+</body>
+</html>
